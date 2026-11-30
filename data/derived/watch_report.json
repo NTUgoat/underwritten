@@ -5,529 +5,335 @@
   "errors": [],
   "new_filings": [
     {
-      "cik": "775215",
-      "issuer": "HBT Financial, Inc.",
-      "form": "8-K",
-      "filed": "2026-11-17",
-      "accession": "0000775215-26-000103",
-      "url": "https://www.sec.gov/Archives/edgar/data/775215/000077521526000103/0000775215-26-000103-index.htm"
-    },
-    {
-      "cik": "1621672",
-      "issuer": "Super League Enterprise, Inc.",
-      "form": "10-Q",
-      "filed": "2026-11-16",
-      "accession": "0001437749-26-037254",
-      "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926037254/0001437749-26-037254-index.htm"
-    },
-    {
       "cik": "1621672",
       "issuer": "Super League Enterprise, Inc.",
       "form": "8-K",
-      "filed": "2026-11-23",
-      "accession": "0001437749-26-037977",
-      "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926037977/0001437749-26-037977-index.htm"
+      "filed": "2026-11-30",
+      "accession": "0001437749-26-038406",
+      "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926038406/0001437749-26-038406-index.htm"
+    },
+    {
+      "cik": "1654126",
+      "issuer": "ZIM Integrated Shipping Services Ltd.",
+      "form": "144",
+      "filed": "2026-11-24",
+      "accession": "0001976408-26-000962",
+      "url": "https://www.sec.gov/Archives/edgar/data/1654126/000197640826000962/0001976408-26-000962-index.htm"
+    },
+    {
+      "cik": "1654126",
+      "issuer": "ZIM Integrated Shipping Services Ltd.",
+      "form": "144",
+      "filed": "2026-11-24",
+      "accession": "0001976408-26-000963",
+      "url": "https://www.sec.gov/Archives/edgar/data/1654126/000197640826000963/0001976408-26-000963-index.htm"
+    },
+    {
+      "cik": "1654126",
+      "issuer": "ZIM Integrated Shipping Services Ltd.",
+      "form": "144",
+      "filed": "2026-11-24",
+      "accession": "0001976408-26-000965",
+      "url": "https://www.sec.gov/Archives/edgar/data/1654126/000197640826000965/0001976408-26-000965-index.htm"
+    },
+    {
+      "cik": "1654126",
+      "issuer": "ZIM Integrated Shipping Services Ltd.",
+      "form": "144",
+      "filed": "2026-11-24",
+      "accession": "0001976408-26-000966",
+      "url": "https://www.sec.gov/Archives/edgar/data/1654126/000197640826000966/0001976408-26-000966-index.htm"
+    },
+    {
+      "cik": "1654126",
+      "issuer": "ZIM Integrated Shipping Services Ltd.",
+      "form": "144",
+      "filed": "2026-11-25",
+      "accession": "0001976408-26-000969",
+      "url": "https://www.sec.gov/Archives/edgar/data/1654126/000197640826000969/0001976408-26-000969-index.htm"
+    },
+    {
+      "cik": "1654126",
+      "issuer": "ZIM Integrated Shipping Services Ltd.",
+      "form": "4",
+      "filed": "2026-11-25",
+      "accession": "0001976408-26-000971",
+      "url": "https://www.sec.gov/Archives/edgar/data/1654126/000197640826000971/0001976408-26-000971-index.htm"
+    },
+    {
+      "cik": "1654126",
+      "issuer": "ZIM Integrated Shipping Services Ltd.",
+      "form": "4",
+      "filed": "2026-11-25",
+      "accession": "0001976408-26-000973",
+      "url": "https://www.sec.gov/Archives/edgar/data/1654126/000197640826000973/0001976408-26-000973-index.htm"
+    },
+    {
+      "cik": "1654126",
+      "issuer": "ZIM Integrated Shipping Services Ltd.",
+      "form": "4",
+      "filed": "2026-11-25",
+      "accession": "0001976408-26-000974",
+      "url": "https://www.sec.gov/Archives/edgar/data/1654126/000197640826000974/0001976408-26-000974-index.htm"
+    },
+    {
+      "cik": "1654126",
+      "issuer": "ZIM Integrated Shipping Services Ltd.",
+      "form": "4",
+      "filed": "2026-11-25",
+      "accession": "0001976408-26-000975",
+      "url": "https://www.sec.gov/Archives/edgar/data/1654126/000197640826000975/0001976408-26-000975-index.htm"
+    },
+    {
+      "cik": "1654126",
+      "issuer": "ZIM Integrated Shipping Services Ltd.",
+      "form": "4",
+      "filed": "2026-11-25",
+      "accession": "0001976408-26-000976",
+      "url": "https://www.sec.gov/Archives/edgar/data/1654126/000197640826000976/0001976408-26-000976-index.htm"
+    },
+    {
+      "cik": "1654126",
+      "issuer": "ZIM Integrated Shipping Services Ltd.",
+      "form": "4",
+      "filed": "2026-11-25",
+      "accession": "0001976408-26-000977",
+      "url": "https://www.sec.gov/Archives/edgar/data/1654126/000197640826000977/0001976408-26-000977-index.htm"
     },
     {
       "cik": "1654126",
       "issuer": "ZIM Integrated Shipping Services Ltd.",
       "form": "6-K",
-      "filed": "2026-11-18",
-      "accession": "0001178913-26-005268",
-      "url": "https://www.sec.gov/Archives/edgar/data/1654126/000117891326005268/0001178913-26-005268-index.htm"
-    },
-    {
-      "cik": "1654126",
-      "issuer": "ZIM Integrated Shipping Services Ltd.",
-      "form": "144",
-      "filed": "2026-11-23",
-      "accession": "0001976408-26-000958",
-      "url": "https://www.sec.gov/Archives/edgar/data/1654126/000197640826000958/0001976408-26-000958-index.htm"
-    },
-    {
-      "cik": "1654126",
-      "issuer": "ZIM Integrated Shipping Services Ltd.",
-      "form": "144",
-      "filed": "2026-11-23",
-      "accession": "0001976408-26-000959",
-      "url": "https://www.sec.gov/Archives/edgar/data/1654126/000197640826000959/0001976408-26-000959-index.htm"
+      "filed": "2026-11-30",
+      "accession": "0001178913-26-005422",
+      "url": "https://www.sec.gov/Archives/edgar/data/1654126/000117891326005422/0001178913-26-005422-index.htm"
     },
     {
       "cik": "1654126",
       "issuer": "ZIM Integrated Shipping Services Ltd.",
       "form": "4",
-      "filed": "2026-11-23",
-      "accession": "0001976408-26-000960",
-      "url": "https://www.sec.gov/Archives/edgar/data/1654126/000197640826000960/0001976408-26-000960-index.htm"
-    },
-    {
-      "cik": "1654126",
-      "issuer": "ZIM Integrated Shipping Services Ltd.",
-      "form": "4",
-      "filed": "2026-11-23",
-      "accession": "0001976408-26-000961",
-      "url": "https://www.sec.gov/Archives/edgar/data/1654126/000197640826000961/0001976408-26-000961-index.htm"
+      "filed": "2026-11-30",
+      "accession": "0001976408-26-000983",
+      "url": "https://www.sec.gov/Archives/edgar/data/1654126/000197640826000983/0001976408-26-000983-index.htm"
     },
     {
       "cik": "1676238",
       "issuer": "Braze, Inc.",
       "form": "144",
-      "filed": "2026-11-18",
-      "accession": "0001950047-26-011316",
-      "url": "https://www.sec.gov/Archives/edgar/data/1676238/000195004726011316/0001950047-26-011316-index.htm"
-    },
-    {
-      "cik": "1676238",
-      "issuer": "Braze, Inc.",
-      "form": "4",
-      "filed": "2026-11-19",
-      "accession": "0001888932-26-000013",
-      "url": "https://www.sec.gov/Archives/edgar/data/1676238/000188893226000013/0001888932-26-000013-index.htm"
-    },
-    {
-      "cik": "1676238",
-      "issuer": "Braze, Inc.",
-      "form": "4",
-      "filed": "2026-11-19",
-      "accession": "0001888935-26-000032",
-      "url": "https://www.sec.gov/Archives/edgar/data/1676238/000188893526000032/0001888935-26-000032-index.htm"
-    },
-    {
-      "cik": "1676238",
-      "issuer": "Braze, Inc.",
-      "form": "4",
-      "filed": "2026-11-19",
-      "accession": "0001889225-26-000010",
-      "url": "https://www.sec.gov/Archives/edgar/data/1676238/000188922526000010/0001889225-26-000010-index.htm"
-    },
-    {
-      "cik": "1676238",
-      "issuer": "Braze, Inc.",
-      "form": "144",
-      "filed": "2026-11-19",
-      "accession": "0001950047-26-011355",
-      "url": "https://www.sec.gov/Archives/edgar/data/1676238/000195004726011355/0001950047-26-011355-index.htm"
-    },
-    {
-      "cik": "1676238",
-      "issuer": "Braze, Inc.",
-      "form": "4",
-      "filed": "2026-11-19",
-      "accession": "0002060697-26-000022",
-      "url": "https://www.sec.gov/Archives/edgar/data/1676238/000206069726000022/0002060697-26-000022-index.htm"
-    },
-    {
-      "cik": "1676238",
-      "issuer": "Braze, Inc.",
-      "form": "4",
-      "filed": "2026-11-19",
-      "accession": "0002078285-26-000009",
-      "url": "https://www.sec.gov/Archives/edgar/data/1676238/000207828526000009/0002078285-26-000009-index.htm"
-    },
-    {
-      "cik": "1676238",
-      "issuer": "Braze, Inc.",
-      "form": "PREM14A",
-      "filed": "2026-11-20",
-      "accession": "0001140361-26-045107",
-      "url": "https://www.sec.gov/Archives/edgar/data/1676238/000114036126045107/0001140361-26-045107-index.htm"
-    },
-    {
-      "cik": "1676238",
-      "issuer": "Braze, Inc.",
-      "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0001888935-26-000034",
-      "url": "https://www.sec.gov/Archives/edgar/data/1676238/000188893526000034/0001888935-26-000034-index.htm"
-    },
-    {
-      "cik": "1690080",
-      "issuer": "FORUM MARKETS Inc",
-      "form": "SCHEDULE 13G/A",
-      "filed": "2026-11-16",
-      "accession": "0002081960-26-000002",
-      "url": "https://www.sec.gov/Archives/edgar/data/1690080/000208196026000002/0002081960-26-000002-index.htm"
-    },
-    {
-      "cik": "1690080",
-      "issuer": "FORUM MARKETS Inc",
-      "form": "S-8",
       "filed": "2026-11-23",
-      "accession": "0001213900-26-122889",
-      "url": "https://www.sec.gov/Archives/edgar/data/1690080/000121390026122889/0001213900-26-122889-index.htm"
+      "accession": "0001950047-26-011450",
+      "url": "https://www.sec.gov/Archives/edgar/data/1676238/000195004726011450/0001950047-26-011450-index.htm"
     },
     {
-      "cik": "1691493",
-      "issuer": "Nu Holdings Ltd.",
-      "form": "3/A",
-      "filed": "2026-11-16",
-      "accession": "0000950103-26-017567",
-      "url": "https://www.sec.gov/Archives/edgar/data/1691493/000095010326017567/0000950103-26-017567-index.htm"
+      "cik": "1676238",
+      "issuer": "Braze, Inc.",
+      "form": "4",
+      "filed": "2026-11-25",
+      "accession": "0002078285-26-000011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1676238/000207828526000011/0002078285-26-000011-index.htm"
+    },
+    {
+      "cik": "1676238",
+      "issuer": "Braze, Inc.",
+      "form": "DEFM14A",
+      "filed": "2026-11-30",
+      "accession": "0001140361-26-045933",
+      "url": "https://www.sec.gov/Archives/edgar/data/1676238/000114036126045933/0001140361-26-045933-index.htm"
     },
     {
       "cik": "1691493",
       "issuer": "Nu Holdings Ltd.",
       "form": "144",
-      "filed": "2026-11-17",
-      "accession": "0001950047-26-011204",
-      "url": "https://www.sec.gov/Archives/edgar/data/1691493/000195004726011204/0001950047-26-011204-index.htm"
-    },
-    {
-      "cik": "1691936",
-      "issuer": "STRYVE FOODS, INC.",
-      "form": "SCHEDULE 13G/A",
-      "filed": "2026-11-16",
-      "accession": "0001172661-26-005254",
-      "url": "https://www.sec.gov/Archives/edgar/data/1691936/000117266126005254/0001172661-26-005254-index.htm"
-    },
-    {
-      "cik": "1698991",
-      "issuer": "Accel Entertainment, Inc.",
-      "form": "3",
-      "filed": "2026-11-20",
-      "accession": "0000935836-26-000638",
-      "url": "https://www.sec.gov/Archives/edgar/data/1698991/000093583626000638/0000935836-26-000638-index.htm"
-    },
-    {
-      "cik": "1698991",
-      "issuer": "Accel Entertainment, Inc.",
-      "form": "SCHEDULE 13G/A",
-      "filed": "2026-11-20",
-      "accession": "0000935836-26-000643",
-      "url": "https://www.sec.gov/Archives/edgar/data/1698991/000093583626000643/0000935836-26-000643-index.htm"
-    },
-    {
-      "cik": "1703057",
-      "issuer": "AbCellera Biologics Inc.",
-      "form": "4",
-      "filed": "2026-11-16",
-      "accession": "0001834411-26-000013",
-      "url": "https://www.sec.gov/Archives/edgar/data/1703057/000183441126000013/0001834411-26-000013-index.htm"
-    },
-    {
-      "cik": "1709048",
-      "issuer": "GLOBALFOUNDRIES Inc.",
-      "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0001709048-26-000267",
-      "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000267/0001709048-26-000267-index.htm"
-    },
-    {
-      "cik": "1709682",
-      "issuer": "Custom Truck One Source, Inc.",
-      "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0001213900-26-122706",
-      "url": "https://www.sec.gov/Archives/edgar/data/1709682/000121390026122706/0001213900-26-122706-index.htm"
-    },
-    {
-      "cik": "1712189",
-      "issuer": "Target Hospitality Corp.",
-      "form": "4",
-      "filed": "2026-11-17",
-      "accession": "0001712189-26-000067",
-      "url": "https://www.sec.gov/Archives/edgar/data/1712189/000171218926000067/0001712189-26-000067-index.htm"
-    },
-    {
-      "cik": "1716166",
-      "issuer": "Vivos Therapeutics, Inc.",
-      "form": "10-Q",
-      "filed": "2026-11-16",
-      "accession": "0001493152-26-052610",
-      "url": "https://www.sec.gov/Archives/edgar/data/1716166/000149315226052610/0001493152-26-052610-index.htm"
+      "filed": "2026-11-27",
+      "accession": "0001950047-26-011591",
+      "url": "https://www.sec.gov/Archives/edgar/data/1691493/000195004726011591/0001950047-26-011591-index.htm"
     },
     {
       "cik": "1716166",
       "issuer": "Vivos Therapeutics, Inc.",
       "form": "8-K",
-      "filed": "2026-11-17",
-      "accession": "0001493152-26-052658",
-      "url": "https://www.sec.gov/Archives/edgar/data/1716166/000149315226052658/0001493152-26-052658-index.htm"
+      "filed": "2026-11-27",
+      "accession": "0001493152-26-054507",
+      "url": "https://www.sec.gov/Archives/edgar/data/1716166/000149315226054507/0001493152-26-054507-index.htm"
     },
     {
-      "cik": "1716166",
-      "issuer": "Vivos Therapeutics, Inc.",
-      "form": "DEFA14A",
-      "filed": "2026-11-20",
-      "accession": "0001493152-26-053566",
-      "url": "https://www.sec.gov/Archives/edgar/data/1716166/000149315226053566/0001493152-26-053566-index.htm"
-    },
-    {
-      "cik": "1716947",
-      "issuer": "Ensysce Biosciences, Inc.",
-      "form": "DEFA14A",
-      "filed": "2026-11-18",
-      "accession": "0001493152-26-053105",
-      "url": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226053105/0001493152-26-053105-index.htm"
-    },
-    {
-      "cik": "1719406",
-      "issuer": "NRX Pharmaceuticals, Inc.",
-      "form": "10-Q",
-      "filed": "2026-11-16",
-      "accession": "0001437749-26-037198",
-      "url": "https://www.sec.gov/Archives/edgar/data/1719406/000143774926037198/0001437749-26-037198-index.htm"
+      "cik": "1725882",
+      "issuer": "INX Ltd",
+      "form": "6-K",
+      "filed": "2026-11-30",
+      "accession": "0001213900-26-124682",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725882/000121390026124682/0001213900-26-124682-index.htm"
     },
     {
       "cik": "1726445",
       "issuer": "Seer, Inc.",
-      "form": "4",
-      "filed": "2026-11-19",
-      "accession": "0002157949-26-000006",
-      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000215794926000006/0002157949-26-000006-index.htm"
+      "form": "SC TO-I",
+      "filed": "2026-11-30",
+      "accession": "0001193125-26-480850",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526480850/0001193125-26-480850-index.htm"
     },
     {
       "cik": "1728190",
       "issuer": "HUYA Inc.",
-      "form": "6-K",
-      "filed": "2026-11-17",
-      "accession": "0001104659-26-128788",
-      "url": "https://www.sec.gov/Archives/edgar/data/1728190/000110465926128788/0001104659-26-128788-index.htm"
+      "form": "S-8",
+      "filed": "2026-11-27",
+      "accession": "0001104659-26-132476",
+      "url": "https://www.sec.gov/Archives/edgar/data/1728190/000110465926132476/0001104659-26-132476-index.htm"
     },
     {
       "cik": "1737806",
       "issuer": "PDD Holdings Inc.",
       "form": "6-K",
-      "filed": "2026-11-19",
-      "accession": "0001104659-26-130116",
-      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926130116/0001104659-26-130116-index.htm"
-    },
-    {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
-      "form": "8-K",
-      "filed": "2026-11-18",
-      "accession": "0001193125-26-467096",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000119312526467096/0001193125-26-467096-index.htm"
-    },
-    {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
-      "form": "25-NSE",
-      "filed": "2026-11-20",
-      "accession": "0000876661-26-000942",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000087666126000942/0000876661-26-000942-index.htm"
+      "filed": "2026-11-24",
+      "accession": "0001104659-26-131295",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926131295/0001104659-26-131295-index.htm"
     },
     {
       "cik": "1739566",
       "issuer": "Utz Brands, Inc.",
       "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0000905148-26-005097",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000090514826005097/0000905148-26-005097-index.htm"
+      "filed": "2026-11-23",
+      "accession": "0001104659-26-131249",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000110465926131249/0001104659-26-131249-index.htm"
     },
     {
       "cik": "1739566",
       "issuer": "Utz Brands, Inc.",
       "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0000905148-26-005098",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000090514826005098/0000905148-26-005098-index.htm"
+      "filed": "2026-11-23",
+      "accession": "0001104659-26-131250",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000110465926131250/0001104659-26-131250-index.htm"
     },
     {
       "cik": "1739566",
       "issuer": "Utz Brands, Inc.",
       "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0000905148-26-005099",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000090514826005099/0000905148-26-005099-index.htm"
+      "filed": "2026-11-23",
+      "accession": "0001104659-26-131251",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000110465926131251/0001104659-26-131251-index.htm"
     },
     {
       "cik": "1739566",
       "issuer": "Utz Brands, Inc.",
+      "form": "SCHEDULE 13D/A",
+      "filed": "2026-11-23",
+      "accession": "0001104659-26-131254",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000110465926131254/0001104659-26-131254-index.htm"
+    },
+    {
+      "cik": "1739566",
+      "issuer": "Utz Brands, Inc.",
+      "form": "EFFECT",
+      "filed": "2026-11-25",
+      "accession": "9999999995-26-003620",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739566/999999999526003620/9999999995-26-003620-index.htm"
+    },
+    {
+      "cik": "1739566",
+      "issuer": "Utz Brands, Inc.",
+      "form": "EFFECT",
+      "filed": "2026-11-25",
+      "accession": "9999999995-26-003621",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739566/999999999526003621/9999999995-26-003621-index.htm"
+    },
+    {
+      "cik": "1739566",
+      "issuer": "Utz Brands, Inc.",
+      "form": "EFFECT",
+      "filed": "2026-11-25",
+      "accession": "9999999995-26-003622",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739566/999999999526003622/9999999995-26-003622-index.htm"
+    },
+    {
+      "cik": "1750593",
+      "issuer": "Fangdd Network Group Ltd.",
+      "form": "6-K",
+      "filed": "2026-11-24",
+      "accession": "0001213900-26-123386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750593/000121390026123386/0001213900-26-123386-index.htm"
+    },
+    {
+      "cik": "1751008",
+      "issuer": "AppLovin Corp",
+      "form": "DEF 14C",
+      "filed": "2026-11-23",
+      "accession": "0001751008-26-000079",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000079/0001751008-26-000079-index.htm"
+    },
+    {
+      "cik": "1751008",
+      "issuer": "AppLovin Corp",
       "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0000905148-26-005100",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000090514826005100/0000905148-26-005100-index.htm"
+      "filed": "2026-11-24",
+      "accession": "0001846998-26-000007",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000184699826000007/0001846998-26-000007-index.htm"
     },
     {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
+      "cik": "1751008",
+      "issuer": "AppLovin Corp",
       "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0000905148-26-005101",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000090514826005101/0000905148-26-005101-index.htm"
+      "filed": "2026-11-24",
+      "accession": "0001848395-26-000016",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000184839526000016/0001848395-26-000016-index.htm"
     },
     {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
+      "cik": "1751008",
+      "issuer": "AppLovin Corp",
       "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0000905148-26-005102",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000090514826005102/0000905148-26-005102-index.htm"
+      "filed": "2026-11-24",
+      "accession": "0002003065-26-000009",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000200306526000009/0002003065-26-000009-index.htm"
     },
     {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
+      "cik": "1751008",
+      "issuer": "AppLovin Corp",
       "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0000905148-26-005103",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000090514826005103/0000905148-26-005103-index.htm"
+      "filed": "2026-11-24",
+      "accession": "0002133938-26-000007",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000213393826000007/0002133938-26-000007-index.htm"
     },
     {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
+      "cik": "1751008",
+      "issuer": "AppLovin Corp",
       "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0000905148-26-005104",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000090514826005104/0000905148-26-005104-index.htm"
+      "filed": "2026-11-24",
+      "accession": "0002133947-26-000009",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000213394726000009/0002133947-26-000009-index.htm"
     },
     {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
+      "cik": "1753539",
+      "issuer": "BlackSky Technology Inc.",
       "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0000905148-26-005105",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000090514826005105/0000905148-26-005105-index.htm"
+      "filed": "2026-11-23",
+      "accession": "0001753539-26-000166",
+      "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000166/0001753539-26-000166-index.htm"
     },
     {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
+      "cik": "1753539",
+      "issuer": "BlackSky Technology Inc.",
       "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0000905148-26-005106",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000090514826005106/0000905148-26-005106-index.htm"
+      "filed": "2026-11-23",
+      "accession": "0001753539-26-000167",
+      "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000167/0001753539-26-000167-index.htm"
     },
     {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
+      "cik": "1753539",
+      "issuer": "BlackSky Technology Inc.",
       "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0000905148-26-005107",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000090514826005107/0000905148-26-005107-index.htm"
+      "filed": "2026-11-23",
+      "accession": "0001753539-26-000168",
+      "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000168/0001753539-26-000168-index.htm"
     },
     {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
-      "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0000905148-26-005108",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000090514826005108/0000905148-26-005108-index.htm"
-    },
-    {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
-      "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0000905148-26-005109",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000090514826005109/0000905148-26-005109-index.htm"
-    },
-    {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
-      "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0000905148-26-005110",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000090514826005110/0000905148-26-005110-index.htm"
-    },
-    {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
-      "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0000905148-26-005111",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000090514826005111/0000905148-26-005111-index.htm"
-    },
-    {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
-      "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0000905148-26-005112",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000090514826005112/0000905148-26-005112-index.htm"
-    },
-    {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
-      "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0000905148-26-005113",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000090514826005113/0000905148-26-005113-index.htm"
-    },
-    {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
-      "form": "4",
-      "filed": "2026-11-20",
-      "accession": "0000905148-26-005114",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000090514826005114/0000905148-26-005114-index.htm"
-    },
-    {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
-      "form": "8-K",
-      "filed": "2026-11-20",
-      "accession": "0001193125-26-470261",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000119312526470261/0001193125-26-470261-index.htm"
-    },
-    {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
-      "form": "SC 13E3/A",
-      "filed": "2026-11-20",
-      "accession": "0001193125-26-470394",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000119312526470394/0001193125-26-470394-index.htm"
-    },
-    {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
-      "form": "POS AM",
-      "filed": "2026-11-20",
-      "accession": "0001193125-26-470418",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000119312526470418/0001193125-26-470418-index.htm"
-    },
-    {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
-      "form": "POS AM",
-      "filed": "2026-11-20",
-      "accession": "0001193125-26-470427",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000119312526470427/0001193125-26-470427-index.htm"
-    },
-    {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
-      "form": "POS AM",
-      "filed": "2026-11-20",
-      "accession": "0001193125-26-470433",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000119312526470433/0001193125-26-470433-index.htm"
-    },
-    {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
-      "form": "S-8 POS",
-      "filed": "2026-11-20",
-      "accession": "0001193125-26-470438",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000119312526470438/0001193125-26-470438-index.htm"
-    },
-    {
-      "cik": "1739566",
-      "issuer": "Utz Brands, Inc.",
-      "form": "S-8 POS",
-      "filed": "2026-11-20",
-      "accession": "0001193125-26-470454",
-      "url": "https://www.sec.gov/Archives/edgar/data/1739566/000119312526470454/0001193125-26-470454-index.htm"
-    },
-    {
-      "cik": "1752828",
-      "issuer": "Celularity Inc",
-      "form": "NT 10-Q",
-      "filed": "2026-11-16",
-      "accession": "0001493152-26-052572",
-      "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226052572/0001493152-26-052572-index.htm"
+      "cik": "1753539",
+      "issuer": "BlackSky Technology Inc.",
+      "form": "S-8",
+      "filed": "2026-11-24",
+      "accession": "0001753539-26-000170",
+      "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000170/0001753539-26-000170-index.htm"
     }
   ],
-  "new_adverse_events": [
-    {
-      "cik": "1752828",
-      "issuer": "Celularity Inc",
-      "reason": "Late quarterly report",
-      "form": "NT 10-Q",
-      "filed": "2026-11-16",
-      "accession": "0001493152-26-052572",
-      "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226052572/0001493152-26-052572-index.htm"
-    }
-  ],
+  "new_adverse_events": [],
   "kill_criteria_due": [],
   "open_positions": 3
 }
